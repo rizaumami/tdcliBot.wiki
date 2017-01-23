@@ -19,7 +19,7 @@
 * [id.lua](https://github.com/rizaumami/tdcliBot/wiki/Id)  
 * [imdb.lua](https://github.com/rizaumami/tdcliBot/wiki/IMDb)  
 * [isup.lua](https://github.com/rizaumami/tdcliBot/wiki/isup)  
-* [pattern.lua](https://github.com/rizaumami/tdcliBot/wiki/Pattern)  
+* [patterns.lua](https://github.com/rizaumami/tdcliBot/wiki/Patterns)  
 * [plugins.lua](https://github.com/rizaumami/tdcliBot/wiki/Plugins)  
 * [quran.lua](https://github.com/rizaumami/tdcliBot/wiki/Quran)  
 * [reddit.lua](https://github.com/rizaumami/tdcliBot/wiki/Reddit)  
