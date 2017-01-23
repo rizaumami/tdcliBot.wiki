@@ -11,7 +11,7 @@
 * [cats.lua](https://github.com/rizaumami/tdcliBot/wiki/Cats)  
 * [currency.lua](https://github.com/rizaumami/tdcliBot/wiki/Currency)  
 * [dilbert.lua](https://github.com/rizaumami/tdcliBot/wiki/Dilbert)  
-* [doge.lua](https://github.com/rizaumami/tdcliBot/wiki/Dogify)  
+* [doge.lua](https://github.com/rizaumami/tdcliBot/wiki/Doge)  
 * [forecast.lua](https://github.com/rizaumami/tdcliBot/wiki/Forecast)  
 * [maps.lua](https://github.com/rizaumami/tdcliBot/wiki/Maps)  
 * [gsmarena.lua](https://github.com/rizaumami/tdcliBot/wiki/GSM-Arena)  
