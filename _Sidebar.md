@@ -3,7 +3,6 @@
 * [Get a bot API](https://github.com/rizaumami/tdcliBot/wiki/Get-a-bot-API)  
 
 **[Frequently Asked Questions](https://github.com/rizaumami/tdcliBot/wiki/Frequently-Asked-Questions)**  
-
 **Plugins:**  
 * [9gag.lua](https://github.com/rizaumami/tdcliBot/wiki/9gag)  
 * [apod.lua](https://github.com/rizaumami/tdcliBot/wiki/Astronomy-Picture-of-the-Day)    
