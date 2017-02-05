@@ -3,6 +3,7 @@
 * [Get an API bot](https://github.com/rizaumami/tdcliBot/wiki/Get-a-bot-API)  
 * [tdcliBot Installation](https://github.com/rizaumami/tdcliBot/wiki/tdcliBot-Installation)  
 
+**[Rank System](https://github.com/rizaumami/tdcliBot/wiki/Rank-system)**  
 **[Frequently Asked Questions](https://github.com/rizaumami/tdcliBot/wiki/Frequently-Asked-Questions)**  
 **Plugins:**  
 * [9gag.lua](https://github.com/rizaumami/tdcliBot/wiki/9gag)  
