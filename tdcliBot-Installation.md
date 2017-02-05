@@ -1,3 +1,4 @@
+- Latest `telegram-cli` only available on pre-build binary that compiled against 64 bit architecture. Make sure your system is 64 bit to deploy `tdcliBot`.
 - The latest [Telegram-cli need a recent gcc](https://valtman.name/telegram-cli/faq) (>= v4.9), so you must have it installed on your system.  
 If you're on Ubuntu, see [this page](http://askubuntu.com/questions/466651/how-do-i-use-the-latest-gcc-on-ubuntu). It's roughly like this:
 
