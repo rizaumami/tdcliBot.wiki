@@ -5,7 +5,7 @@
 
 **[Rank System](https://github.com/rizaumami/tdcliBot/wiki/Rank-system)**  
 **[Frequently Asked Questions](https://github.com/rizaumami/tdcliBot/wiki/Frequently-Asked-Questions)**  
-**Plugins:**  
+**[Plugins:](https://github.com/rizaumami/tdcliBot/wiki/Plugins-Type)**  
 * [9gag.lua](https://github.com/rizaumami/tdcliBot/wiki/9gag)  
 * [apod.lua](https://github.com/rizaumami/tdcliBot/wiki/Astronomy-Picture-of-the-Day)    
 * [bing.lua](https://github.com/rizaumami/tdcliBot/wiki/Bing)    
