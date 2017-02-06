@@ -41,6 +41,7 @@
 * [quran.lua](https://github.com/rizaumami/tdcliBot/wiki/Quran)  
 * [reddit.lua](https://github.com/rizaumami/tdcliBot/wiki/Reddit)  
 * [salat.lua](https://github.com/rizaumami/tdcliBot/wiki/Salat)  
+* [setlang.lua](https://github.com/rizaumami/tdcliBot/wiki/Sets-Bots-Language)  
 * [sudo.lua](https://github.com/rizaumami/tdcliBot/wiki/Sudo)  
 * [time.lua](https://github.com/rizaumami/tdcliBot/wiki/Time)  
 * [translate.lua](https://github.com/rizaumami/tdcliBot/wiki/Translate)  
