@@ -48,6 +48,7 @@
 * [translate.lua](https://github.com/rizaumami/tdcliBot/wiki/Translate)  
 * [unicode.lua](https://github.com/rizaumami/tdcliBot/wiki/Unicode)  
 * [urbandictionary.lua](https://github.com/rizaumami/tdcliBot/wiki/Urban-Dictionary)  
+* [whitelist.lua](https://github.com/rizaumami/tdcliBot/wiki/Whitelist)  
 * [whois.lua](https://github.com/rizaumami/tdcliBot/wiki/Whois) 
 * [wikipedia.lua](https://github.com/rizaumami/tdcliBot/wiki/Wikipedia) 
 * [xkcd.lua](https://github.com/rizaumami/tdcliBot/wiki/xkcd) 
