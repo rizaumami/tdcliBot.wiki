@@ -10,6 +10,8 @@ If you're on Ubuntu, see [this page](http://askubuntu.com/questions/466651/how-d
 
 - `tdcliBot` uses bot API for some tasks. Ask for a token to [@BotFather](https://t.me/BotFather). See [this page](https://github.com/rizaumami/tdcliBot/wiki/Get-a-bot-API).
 
+[![tdcliBot installation cast](https://asciinema.org/a/102085.png)](https://asciinema.org/a/102085)
+
 - Clone `tdcliBot` repo and then install its requirements.
 
     ```bash
