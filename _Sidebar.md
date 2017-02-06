@@ -7,6 +7,7 @@
 **[Frequently Asked Questions](https://github.com/rizaumami/tdcliBot/wiki/Frequently-Asked-Questions)**  
 **[Plugins:](https://github.com/rizaumami/tdcliBot/wiki/Plugins-Type)**  
 * [9gag.lua](https://github.com/rizaumami/tdcliBot/wiki/9gag)  
+* [administration.lua](https://github.com/rizaumami/tdcliBot/wiki/Administration)  
 * [apod.lua](https://github.com/rizaumami/tdcliBot/wiki/Astronomy-Picture-of-the-Day)    
 * [base64.lua](https://github.com/rizaumami/tdcliBot/wiki/Base-64)    
 * [binary.lua](https://github.com/rizaumami/tdcliBot/wiki/Binary)    
