@@ -18,6 +18,7 @@
 * [calculator.lua](https://github.com/rizaumami/tdcliBot/wiki/Calculator)  
 * [catfact.lua](https://github.com/rizaumami/tdcliBot/wiki/Cat-Facts)  
 * [cats.lua](https://github.com/rizaumami/tdcliBot/wiki/Cats)  
+* [channel.lua](https://github.com/rizaumami/tdcliBot/wiki/Channel)  
 * [currency.lua](https://github.com/rizaumami/tdcliBot/wiki/Currency)  
 * [dilbert.lua](https://github.com/rizaumami/tdcliBot/wiki/Dilbert)  
 * [doge.lua](https://github.com/rizaumami/tdcliBot/wiki/Doge)  
