@@ -1,4 +1,6 @@
-Various uncategorized functions.
+Various system level functions.
+
+***
 
 ## Shell Commands
 
@@ -13,14 +15,14 @@ Command | Description
 
 **Example**:  
 - `!bin git pull`
-- `!bin sudo restart tdcliBot`
 
 ***
 
 ## Bot API
 
-Message formatting only enabled for bot API. Merbot uses bot API to send pretty message.  
-When first deploying `merbot`, the installation wizard will asking for bot API token.  
+Latest `telegram-cli` already able to send bold, italic, and monospace formatted message. But, no for link.  
+So, we need an api bot account to send messages that contains link.  
+When first deploying `tdcliBot`, the installation wizard will asking for a bot API token.  
 If need to change the token, use following command:
 
 Command | Description
@@ -48,7 +50,7 @@ Set bots language.
 
 Command | Description
 --------|-----------------
-`!setlang` [language_code]` | Set bots language. Language ID is in a form of ISO 639-1 language code.
+`!setlang` [language_code]` | Set bots language. Language ID is in a form of [ISO 639-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
 
 ***
 
@@ -81,6 +83,9 @@ Command | Description
 
 ## Download Bots configurations file
 
+Executes this command in a bot's private message to get system wide configuration file (`config.lua`).  
+Executes this command inside a managed group to get group wide configuration file (`config-[chat_id].lua`)
+
 Command | Description
 --------|-----------------
-`!getconfig` | Download bots `config.lua`.
+`!getconfig` | Download `config.lua` or `config-[chat_id].lua`. `chat_id` is group's id.
