@@ -9,6 +9,7 @@
 * [9gag.lua](https://github.com/rizaumami/tdcliBot/wiki/9gag)  
 * [administration.lua](https://github.com/rizaumami/tdcliBot/wiki/Administration)  
 * [apod.lua](https://github.com/rizaumami/tdcliBot/wiki/Astronomy-Picture-of-the-Day)    
+* [banhammer.lua](https://github.com/rizaumami/tdcliBot/wiki/Ban-Hammer)  
 * [base64.lua](https://github.com/rizaumami/tdcliBot/wiki/Base-64)    
 * [binary.lua](https://github.com/rizaumami/tdcliBot/wiki/Binary)    
 * [bing.lua](https://github.com/rizaumami/tdcliBot/wiki/Bing)    
