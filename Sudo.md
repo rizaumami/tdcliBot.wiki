@@ -1,6 +1,17 @@
 Various system level functions.
 
 ***
+## Autoleave
+
+If enabled, bot will leaving if invited to unmanaged groups.  
+It's better to fine tuning bots privacy settings, e.g, only allow contacts to invite bots into a group.
+
+Command | Description
+--------|------------
+`!autoleave enable` | Bot will leaving if invited to unmanaged groups.  
+`!autoleave enable` | Bot will stays if invited to unmanaged groups.  
+
+***
 
 ## Shell Commands
 
