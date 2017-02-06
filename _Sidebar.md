@@ -27,6 +27,7 @@
 * [fact.lua](https://github.com/rizaumami/tdcliBot/wiki/Facts)  
 * [forecast.lua](https://github.com/rizaumami/tdcliBot/wiki/Forecast)  
 * [github.lua](https://github.com/rizaumami/tdcliBot/wiki/GitHub)  
+* [groupmanager.lua](https://github.com/rizaumami/tdcliBot/wiki/Group-Manager)  
 * [gsmarena.lua](https://github.com/rizaumami/tdcliBot/wiki/GSM-Arena)  
 * [help.lua](https://github.com/rizaumami/tdcliBot/wiki/Help)  
 * [hexcolor.lua](https://github.com/rizaumami/tdcliBot/wiki/Hex-Color)  
