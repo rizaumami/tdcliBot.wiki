@@ -4,9 +4,9 @@ Removes a user from the group.
 
 Command | Description
 --------|------------
-`!kicks` | Removes a user from the group by reply.
-`!kicks [username]` | Removes a user from the group by its username.
-`!kicks [user_id]` | Removes a user from the group by its user_id.
+`!kick` | Removes a user from the group by reply.
+`!kick [username]` | Removes a user from the group by its username.
+`!kick [user_id]` | Removes a user from the group by its user_id.
 `!kickme` | Removes user from the group.
 
 ***
@@ -33,3 +33,20 @@ Command | Description
 `!gunban` | Globally unbans a user from the group by reply.
 `!gunban [username]` | Globally unbans a user from the group by its username.
 `!gunban [user_id]` | Globally unbans a user from the group by its user_id.
+
+***
+
+## Privileges
+
+Command | sudo | admin | owner | mod | user
+--------|------|-------|-------|-----|------
+`!kick` | ✅ | ✅ | ✅ | ✅ | ❌
+`!kickme` | ✅ | ✅ | ✅ | ✅ | ✅
+`!ban` | ✅ | ✅ | ✅ | ✅ | ❌
+`!banlist` | ✅ | ✅ | ✅ | ✅ | ❌ 
+`!banlist clear` | ✅ | ✅ | ✅ | ❌ | ❌ 
+`!unban` | ✅ | ✅ | ✅ | ✅ | ❌
+`!gban` | ✅ | ✅ | ❌ | ❌ | ❌
+`!gbanlist` | ✅ | ✅ | ❌ | ❌ | ❌ 
+`!gbanlist clear` | ✅ | ✅ | ❌ | ❌ | ❌
+`!gunban` | ✅ | ✅ | ❌ | ❌ | ❌
