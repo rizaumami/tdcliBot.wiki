@@ -55,16 +55,6 @@ Command | Description
 
 ***
 
-## Bots Language
-
-Set bots language.
-
-Command | Description
---------|-----------------
-`!setlang` [language_code]` | Set bots language. Language ID is in a form of [ISO 639-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
-
-***
-
 ## Message Dumping
 
 Returns the raw json of a message.
