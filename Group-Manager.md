@@ -47,3 +47,41 @@ Command | Description
 `!rules` | Returns the group's list of rules, or a specific rule.
 `!modlist` | Returns a list of moderators for the group.
 `!link` | Returns the group's link.
+
+***
+
+## Privileges
+
+Command | sudo | admin | owner | mod | user
+--------|------|-------|-------|-----|------
+`!about` | ✅ | ✅ | ✅ | ✅ | ✅
+`!setabout` | ✅ | ✅ | ✅ | ❌ | ❌
+`!resetabout` | ✅ | ✅ | ✅ | ❌ | ❌
+`!motd` | ✅ | ✅ | ✅ | ✅ | ✅
+`!setmotd` | ✅ | ✅ | ✅ | ✅ | ❌
+`!resetmotd` | ✅ | ✅ | ✅ | ✅ | ❌
+`!setname` | ✅ | ✅ | ✅ | ✅ | ❌
+`!setphoto` | ✅ | ✅ | ✅ | ✅ | ❌
+`!rules` | ✅ | ✅ | ✅ | ✅ | ✅
+`!setrules` | ✅ | ✅ | ✅ | ✅ | ❌
+`!addrule` | ✅ | ✅ | ✅ | ❌ | ❌
+`!changerule` | ✅ | ✅ | ❌ | ❌ | ❌
+`!resetrules` | ✅ | ✅ | ❌ | ❌ | ❌
+`!link` | ✅ | ✅ | ✅ | ✅ | ✅
+`!setlink` | ✅ | ✅ | ✅ | ✅ | ❌
+`!filter` | ✅ | ✅ | ✅ | ❌ | ❌
+`!mod` | ✅ | ✅ | ✅ | ❌ | ❌
+`!demod` | ✅ | ✅ | ✅ | ❌ | ❌
+`!modlist` | ✅ | ✅ | ✅ | ✅ | ✅
+`!modlist clear` | ✅ | ✅ | ✅ | ❌ | ❌
+`!lock` | ✅ | ✅ | ✅ | ✅ | ❌
+`!unlock` | ✅ | ✅ | ✅ | ✅ | ❌
+`!settings` | ✅ | ✅ | ✅ | ❌ | ❌
+`!getconfig` | ✅ | ✅ | ✅ | ❌ | ❌
+`!autoban` | ✅ | ✅ | ✅ | ✅ | ❌
+`!antiflood` | ✅ | ✅ | ✅ | ❌ | ❌
+`!private` | ✅ | ✅ | ✅ | ❌ | ❌
+`!public` | ✅ | ✅ | ✅ | ❌ | ❌
+`!setwelcome` | ✅ | ✅ | ✅ | ❌ | ❌
+`!resetwelcome` | ✅ | ✅ | ✅ | ❌ | ❌
+`!setgoodbye` | ✅ | ✅ | ✅ | ❌ | ❌
