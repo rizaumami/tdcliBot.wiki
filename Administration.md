@@ -97,3 +97,22 @@ Sends message to all of the managed groups.
 Command | Description
 --------|------------
 `broadcast [text]` | Sends `text` to all of the managed groups.
+
+***
+
+## Privileges
+
+Command | sudo | admin | owner | mod | user
+--------|------|-------|-------|-----|------
+`!mkgroup` | ✅ | ✅ | ❌ | ❌ | ❌
+`!mksupergroup` | ✅ | ✅ | ❌ | ❌ | ❌
+`!gadd` | ✅ | ✅ | ❌ | ❌ | ❌
+`!grem` | ✅ | ✅ | ❌ | ❌ | ❌ 
+`!groups` | ✅ | ✅ | ❌ | ❌ | ❌ 
+`!admin` | ✅ | ❌ | ❌ | ❌ | ❌
+`!adminlist` | ✅ | ✅ | ❌ | ❌ | ❌
+`!deadmin` | ✅ | ❌ | ❌ | ❌ | ❌ 
+`!owner` | ✅ | ✅ | ✅ | ✅ | ✅
+`!setowner` | ✅ | ✅ | ❌ | ❌ | ❌
+`!deowner` | ✅ | ✅ | ❌ | ❌ | ❌
+`!broadcast` | ✅ | ✅ | ❌ | ❌ | ❌
