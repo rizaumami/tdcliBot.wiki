@@ -1,6 +1,6 @@
 **[Home](https://github.com/rizaumami/tdcliBot/wiki)**  
 **Installation:**  
-* [Get an API bot](https://github.com/rizaumami/tdcliBot/wiki/Get-a-bot-API)  
+* [Get an API bot](https://github.com/rizaumami/tdcliBot/wiki/Get-an-API-Bot)  
 * [tdcliBot Installation](https://github.com/rizaumami/tdcliBot/wiki/tdcliBot-Installation)  
 
 **[Rank System](https://github.com/rizaumami/tdcliBot/wiki/Rank-system)**  
