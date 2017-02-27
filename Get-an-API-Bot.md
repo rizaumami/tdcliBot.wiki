@@ -1,8 +1,6 @@
-The reason why is `merbot` must be accompanied by a Telegram bot API is because of message formatting.  
-Formatted message (**bold**, _italic_, `monospace`, and link) is lovely. Unfortunately, `telegram-cli` and normal accounts unable to send a formatted message.  
-A kind of simple but also complicated way so `merbot` could send formatted message is by utilize a bot API to send the messages.  
+Until now, regular account have no capability to send a link formatted message. So, as a workaround, we uses a Telegram bot API account to send a link formatted messages.
 
-Before proceed to deploy `merbot`, please keep a bot api key handy. If not yet have it, please register a bot account to [@botfather](https://telegram.me/botfather).
+Before proceed to deploy `tdcliBot`, please keep a bot api key handy. If not yet have it, please register a bot account to [@botfather](https://telegram.me/botfather).
 
 #### Register a bot API account
 
